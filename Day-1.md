@@ -8,6 +8,10 @@
 * For each line add the number read to the sum and see if the result has been already seen. If yes, stop and return it, otherwise continue to read the lines.
 
 ### Things learned
-1. Read from file
-* readLines: return the file content as List<String> -> use with caution/don't use if file is huge
-* useLines: opens the file, exposes the content as Sequence<String>, closes the file
+1. Read from file (methods used)
+    * File(filename).readLines(): return the file content as List<String> -> use with caution/don't use if file is huge
+    * File(filename).useLines{ }: opens the file, exposes the content as Sequence<String>, closes the file and returns the value returned by the block.
+2. it: implicit name of a single parameter in lambdas, no need for the "(param) ->" part. Even though, in case of nested lambdas, having different parameters all named "it" can be confusing. 
+3. fold() vs reduce() on collections: 
+    * fold(start) { sum, el -> sum + el } fold takes initial value (start) for the accumulator
+    * reduce() { sum, el -> sum + el } reduce starts from first element of collection as accumulator
