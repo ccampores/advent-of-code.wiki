@@ -9,9 +9,11 @@
 
 ### Things learned
 1. Read from file (methods used)
-    * File(filename).readLines(): return the file content as List<String> -> use with caution/don't use if file is huge
+    * File(filename).readLines(): returns the file content as List<String>
     * File(filename).useLines{ }: opens the file, exposes the content as Sequence<String>, closes the file and returns the value returned by the block.
 2. it: implicit name of a single parameter in lambdas, no need for the "(param) ->" part. Even though, in case of nested lambdas, having different parameters all named "it" can be confusing. 
 3. fold() vs reduce() on collections: 
     * fold(start) { sum, el -> sum + el } fold takes initial value (start) for the accumulator
     * reduce() { sum, el -> sum + el } reduce starts from first element of collection as accumulator
+4. Nice reminder: String.toInt() handles also +/- 
+5. Mutable vs Immutable collections: Java collections in Kotlin are Mutable (because they define add(), remove() etc...)
