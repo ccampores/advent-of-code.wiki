@@ -1,1 +1,1 @@
-Welcome to the advent-of-code wiki!
+Thoughts and things learned for each daily challenge. 
