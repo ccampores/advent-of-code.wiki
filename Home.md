@@ -1,1 +1,1 @@
-Thoughts and things learned for each daily challenge. 
+Thoughts and things learned (from a Java/C#-learning Kotlin developer perspective) for each daily challenge. 
